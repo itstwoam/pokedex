@@ -1,0 +1,6 @@
+/bin/
+/*.exe
+*.log
+*.env
+*.DS_Store
+.idea/
